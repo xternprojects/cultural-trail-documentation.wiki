@@ -64,3 +64,34 @@ If failed: <b>400 Bad Request</b>
     {
         "error": STRING
     }
+
+### GET /corridors #
+
+<i>Response:</i>
+
+    [
+        {
+            "name": STRING
+            "boundingBox": /* represent geo box somehow */
+        },
+        ...
+    ]
+
+### POST /corridors
+
+### GET /items #
+
+<i>Response:</i>
+
+    [
+        {
+            "name": STRING
+            "issues": [
+                STRING,
+                ...
+            ]
+        },
+        ...
+    ]
+
+### POST /items
